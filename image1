@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: rubi-pod
+  namespace: rubi
+  labels:
+    run: rubi-pod
+
+spec:
+  containers:
+  - name: rubi-pod
+    image: nginx
+
+status:
+  phase: Running
+  podIP: 172.31.19.68
+  nodeName: ip-172-31-30-165
